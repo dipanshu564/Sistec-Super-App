@@ -1,0 +1,11 @@
+{
+  "name": "SISTec College Super App",
+  "description": "A modern smart campus management system for Sagar Institute of Science and Technology, Bhopal. Features QR attendance with face and GPS verification, notes sharing, events, placements, marketplace, and lost & found.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
